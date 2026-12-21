@@ -17,7 +17,7 @@ download and install packages.
 
 Weka 3.8 is the latest stable version of Weka. This branch of Weka
 only receives bug fixes and upgrades that do not break compatibility
-with earlier 3.8 releases, although major new features may become
+with earlier 3.8 releases, although major new features may become 
 available in packages.  There are different options for downloading
 and installing it on your system:
 
